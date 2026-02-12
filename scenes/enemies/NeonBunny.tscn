@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/NeonBunnyAI.gd" id="1"]
+
+[sub_resource type="CapsuleMesh" id="1"]
+radius = 0.35
+height = 1.2
+
+[node name="NeonBunny" type="Node3D"]
+script = ExtResource("1")
+waypoints = PackedStringArray("WP_Diner", "WP_HallLeftA", "WP_HallLeftB", "WP_OfficeLeft")
+
+[node name="Body" type="MeshInstance3D" parent="."]
+mesh = SubResource("1")

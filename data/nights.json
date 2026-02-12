@@ -1,0 +1,39 @@
+{
+  "nights": {
+    "1": {
+      "duration_seconds": 420,
+      "camera_glitch_chance": 0.02,
+      "neon_bunny": { "tick_interval": 4.5, "move_chance": 0.34, "aggression": 0.1 },
+      "chef_doll": { "tick_interval": 5.2, "move_chance": 0.28 },
+      "vent_worm": { "tick_interval": 5.8, "move_chance": 0.25 }
+    },
+    "2": {
+      "duration_seconds": 440,
+      "camera_glitch_chance": 0.03,
+      "neon_bunny": { "tick_interval": 4.1, "move_chance": 0.42, "aggression": 0.14 },
+      "chef_doll": { "tick_interval": 4.8, "move_chance": 0.34 },
+      "vent_worm": { "tick_interval": 5.2, "move_chance": 0.31 }
+    },
+    "3": {
+      "duration_seconds": 460,
+      "camera_glitch_chance": 0.05,
+      "neon_bunny": { "tick_interval": 3.8, "move_chance": 0.5, "aggression": 0.16 },
+      "chef_doll": { "tick_interval": 4.4, "move_chance": 0.42 },
+      "vent_worm": { "tick_interval": 4.8, "move_chance": 0.38 }
+    },
+    "4": {
+      "duration_seconds": 480,
+      "camera_glitch_chance": 0.08,
+      "neon_bunny": { "tick_interval": 3.4, "move_chance": 0.58, "aggression": 0.18 },
+      "chef_doll": { "tick_interval": 4.0, "move_chance": 0.5 },
+      "vent_worm": { "tick_interval": 4.4, "move_chance": 0.45 }
+    },
+    "5": {
+      "duration_seconds": 520,
+      "camera_glitch_chance": 0.12,
+      "neon_bunny": { "tick_interval": 3.1, "move_chance": 0.68, "aggression": 0.21 },
+      "chef_doll": { "tick_interval": 3.6, "move_chance": 0.58 },
+      "vent_worm": { "tick_interval": 4.0, "move_chance": 0.53 }
+    }
+  }
+}

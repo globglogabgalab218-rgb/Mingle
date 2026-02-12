@@ -1,0 +1,56 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/GameController.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/game/Office.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/game/CameraSystem.tscn" id="3"]
+[ext_resource type="Script" path="res://scripts/core/TimeManager.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/core/PowerManager.gd" id="5"]
+
+[sub_resource type="PlaneMesh" id="1"]
+size = Vector2(30, 30)
+
+[node name="Game" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Office" parent="." instance=ExtResource("2")]
+
+[node name="CameraController" parent="." instance=ExtResource("3")]
+
+[node name="TimeManager" type="Node" parent="."]
+script = ExtResource("4")
+
+[node name="PowerManager" type="Node" parent="."]
+script = ExtResource("5")
+
+[node name="Enemies" type="Node3D" parent="."]
+
+[node name="Waypoints" type="Node3D" parent="."]
+
+[node name="WP_Diner" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(0, 0, -14)
+[node name="WP_HallLeftA" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(-7, 0, -10)
+[node name="WP_HallLeftB" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(-6, 0, -4)
+[node name="WP_OfficeLeft" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(-3, 0, 1)
+[node name="WP_Kitchen" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(6, 0, -16)
+[node name="WP_Storage" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(8, 0, -8)
+[node name="WP_OfficeRight" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(3, 0, 1)
+[node name="WP_VentA" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(-2, 2, -10)
+[node name="WP_VentB" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(0, 2, -6)
+[node name="WP_VentC" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(0, 2, -2)
+[node name="WP_OfficeVent" type="Marker3D" parent="Waypoints" groups=["waypoint"]]
+position = Vector3(0, 2, 0)
+
+[node name="StaticMap" type="Node3D" parent="."]
+
+[node name="DinerFloor" type="MeshInstance3D" parent="StaticMap"]
+mesh = SubResource("1")
+position = Vector3(0, -1, -10)

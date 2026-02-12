@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/VentWormAI.gd" id="1"]
+
+[sub_resource type="CylinderMesh" id="1"]
+top_radius = 0.2
+bottom_radius = 0.2
+height = 1.0
+
+[node name="VentWorm" type="Node3D"]
+script = ExtResource("1")
+waypoints = PackedStringArray("WP_VentA", "WP_VentB", "WP_VentC", "WP_OfficeVent")
+
+[node name="Body" type="MeshInstance3D" parent="."]
+mesh = SubResource("1")
+rotation_degrees = Vector3(90, 0, 0)
