@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/ChefDollAI.gd" id="1"]
+
+[sub_resource type="BoxMesh" id="1"]
+size = Vector3(0.8, 1.4, 0.6)
+
+[node name="ChefDoll" type="Node3D"]
+script = ExtResource("1")
+waypoints = PackedStringArray("WP_Kitchen", "WP_Storage", "WP_Diner", "WP_OfficeRight")
+
+[node name="Body" type="MeshInstance3D" parent="."]
+mesh = SubResource("1")
